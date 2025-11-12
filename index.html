@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lunarae - AI Modna Asistentica</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <style>
+    /* Reset osnovno */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Lato', sans-serif;
+      background: linear-gradient(135deg, #9fcbff 0%, #b87cee 100%);
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #6a3ec8;
+      color: #fff;
+      padding: 20px 15px;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(106, 62, 200, 0.5);
+    }
+    header h1 {
+      margin: 0;
+      font-weight: 700;
+      font-size: 2.8rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    header .slogan {
+      font-style: italic;
+      font-weight: 300;
+      margin-top: 6px;
+      font-size: 1.2rem;
+      color: #d9b8ff;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      background: #fff;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 30px 40px;
+      border-radius: 15px;
+      box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+      transition: box-shadow 0.3s ease;
+    }
+    .container:hover {
+      box-shadow: 0 18px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    h2 {
+      color: #6a3ec8;
+      font-weight: 700;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      border-bottom: 3px solid #9fcbff;
+      padding-bottom: 8px;
+    }
+    h3 {
+      font-weight: 600;
+      color: #8b60ff;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      font-size: 1.4rem;
+    }
+
+    p {
+      margin: 0 0 20px 0;
+      font-weight: 400;
+      font-size: 1.1rem;
+      color: #444;
+    }
+    ul {
+      margin: 0 0 25px 20px;
+      color: #444;
+      font-size: 1.1rem;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+
+    a {
+      color: #6a3ec8;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.25s ease;
+    }
+    a:hover {
+      color: #b87cee;
+      text-decoration: underline;
+    }
+
+    .logo {
+      display: block;
+      max-width: 180px;
+      margin: 30px auto 10px auto;
+      filter: drop-shadow(0 1px 1px rgba(106, 62, 200, 0.3));
+    }
+
+    /* Buttons za pozive na akciju */
+    .btn {
+      display: inline-block;
+      background-color: #6a3ec8;
+      color: white;
+      padding: 12px 28px;
+      border-radius: 30px;
+      font-weight: 700;
+      font-size: 1rem;
+      margin-top: 20px;
+      cursor: pointer;
+      box-shadow: 0 6px 10px rgba(106, 62, 200, 0.3);
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+      text-decoration: none;
+      user-select: none;
+    }
+    .btn:hover {
+      background-color: #5328a1;
+      box-shadow: 0 8px 14px rgba(83, 40, 161, 0.7);
+    }
+
+    /* Kontakt sekcija */
+    .contact-info p {
+      margin-bottom: 12px;
+      font-weight: 600;
+      font-size: 1.1rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 640px) {
+      .container {
+        margin: 25px 15px;
+        padding: 25px 20px;
+      }
+      header h1 {
+        font-size: 2rem;
+      }
+      header .slogan {
+        font-size: 1rem;
+      }
+      h2 {
+        font-size: 1.5rem;
+      }
+      h3 {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>LUNARAE</h1>
+    <div class="slogan">Odaberi. Isprobaj. Zablistaj!</div>
+  </header>
+
+  <section class="container">
+    <img src="../images/emica.png" alt="Lunarae logo" class="logo" />
+    <p>
+      Tvoja pametna AI modna asistentica koja ti omogućuje da vidiš kako ti odjeća pristaje prije nego što je kupiš.<br />
+      Uštedi vrijeme, novac i uvijek izgledaj savršeno.
+    </p>
+  </section>
+
+  <section class="container">
+    <h2>O aplikaciji</h2>
+    <p>Lunarae je moderna AI aplikacija koja spaja modu i tehnologiju.</p>
+    <p>Dovoljno je da se fotografiraš, uneseš svoje mjere, odabereš trgovinu i odjevni predmet i aplikacija ti pokaže:</p>
+    <ul>
+      <li>Kako ti odjeća stoji</li>
+      <li>Koji broj ti najbolje pristaje</li>
+      <li>Gdje je najpovoljnija cijena</li>
+      <li>I koji dodaci i frizure ti najbolje odgovaraju</li>
+    </ul>
+  </section>
+
+  <section class="container">
+    <h2>Značajke aplikacije</h2>
+    <ul>
+      <li><strong>Virtualno isprobavanje</strong> – Uploadaj sliku i vidi kako ti stoji odjeća.</li>
+      <li><strong>Preporuka veličina</strong> – AI analizira tvoje mjere i preporučuje točan broj.</li>
+      <li><strong>Usporedba cijena</strong> – Pronađi najbolju ponudu za isti proizvod.</li>
+      <li><strong>AI stilistica</strong> – Preporučuje kombinacije, dodatke i frizure.</li>
+      <li><strong>Profil korisnika</strong> – Spremi omiljene trgovine i stilove.</li>
+    </ul>
+  </section>
+
+  <section class="container">
+    <h2>Cjenik</h2>
+    <h3>Posebna ponuda:</h3>
+    <p>
+      Prva tri dana besplatno za sve korisnike.<br />
+      Prvih 50 korisnika dobiva tjedan dana besplatno!
+    </p>
+
+    <h3>🪄 Pretplate</h3>
+    <p><strong>Mjesečna pretplata:</strong><br />
+      Obični model: 7,99 € / mj.<br />
+      Pro model: 14,99 € / mj.
+    </p>
+    <p><strong>Godišnja pretplata:</strong><br />
+      Obični model: 74,99 € / god.<br />
+      Pro model: 119,99 € / god.
+    </p>
+    <p><em>Blagdanske ponude do 35% popusta!</em></p>
+
+    <h3>AI modeli</h3>
+    <ul>
+      <li><strong>Obični model</strong><br />
+        Pristup do 20 trgovina<br />
+        Osnovno virtualno isprobavanje<br />
+        Preporuke veličina<br />
+        Ograničene preporuke dodataka<br />
+        Standardne AI funkcije
+      </li>
+      <li><strong>Pro model</strong><br />
+        Pristup do 40 trgovina<br />
+        Napredno AI isprobavanje s detaljnim 3D prikazom<br />
+        Stilističke preporuke i kombinacije<br />
+        Uspoređivanje cijena istih proizvoda<br />
+        Preporuke dodataka, frizura i nakita<br />
+        Brži prikaz
+      </li>
+    </ul>
+  </section>
+
+  <section class="container">
+    <h2>Zašto Lunarae?</h2>
+    <p>Online kupovina nikad nije bila ovako jednostavna.</p>
+    <p>Lunarae rješava sve probleme modernih kupaca:</p>
+    <ul>
+      <li>Neodgovarajuće veličine</li>
+      <li>Skupe i spore povrate</li>
+      <li>Nesigurnost oko izgleda odjeće</li>
+    </ul>
+    <p>🎯 <strong>Cilj:</strong> Uštedjeti tvoje vrijeme i novac</p>
+  </section>
+
+  <section class="container">
+    <h2>Kako početi</h2>
+    <ul>
+      <li>Preuzmi aplikaciju (uskoro dostupno na Google Play i App Store)</li>
+      <li>Napravi profil i unesi svoje mjere</li>
+      <li>Odaberi trgovinu</li>
+      <li>Isprobaj. Usporedi. Zablistaj!</li>
+    </ul>
+    <a href="#" class="btn">Preuzmi aplikaciju</a>
+  </section>
+
+  <section class="container contact-info">
+    <h2>Kontakt i društvene mreže</h2>
+    <p>Email: <a href="mailto:lunarae.app@gmail.com">lunarae.app@gmail.com</a></p>
+    <p>Instagram: <a href="https://www.instagram.com/lunarae.app" target="_blank" rel="noopener">@lunarae.app</a></p>
+    <p>TikTok: <a href="https://www.tiktok.com/@lunarae_style" target="_blank" rel="noopener">@lunarae_style</a></p>
+    <p>YouTube: <a href="https://www.youtube.com/lunarae.style" target="_blank" rel="noopener">lunarae.style</a></p>
+  </section>
+
+</body>
+</html>
